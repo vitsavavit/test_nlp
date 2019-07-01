@@ -1,0 +1,2 @@
+ThaiVec.model filter=lfs diff=lfs merge=lfs -text
+ThaiVocab.vector filter=lfs diff=lfs merge=lfs -text

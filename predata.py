@@ -11,7 +11,7 @@ if __name__ == '__main__':
     logging.root.setLevel(level=logging.INFO)
     logger.info("running %s" % ' '.join(sys.argv))
 
-    prevocab_thai = open("data/train/AllOut", "r").read().split("|")
+    prevocab_thai = open("data/train/datasets/AllOut", "r").read().split("|")
     prevocab_thai.insert(0, "<PAD>")
     prevocab_thai.insert(1, "<UNK>")
 
